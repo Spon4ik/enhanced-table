@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ExtensionManifest xmlns="http://tableau.com/api">
+  <DashboardExtension>
+    <Name>Multi Chart Table Extension</Name>
+    <Description>Table extension with multiple chart types per measure</Description>
+    <Author>Your Name</Author>
+    <Version>1.0</Version>
+    <Script src="http://localhost:5500/scripte src="http://localhost:5500/style.css"ocalhost:5500/index.html
+  </DashboardExtension>
+</ExtensionManifest>

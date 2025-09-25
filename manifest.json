@@ -1,0 +1,11 @@
+{
+  "name": "MultiChartTableExtension",
+  "description": "Tableau Extension with multiple chart types per measure",
+  "author": "Your Name",
+  "version": "1.0",
+  "script": "script.js",
+  "style": "style.css",
+  "html": "index.html",
+  "extension_type": "dashboard",
+  "min_api_version": "1.1"
+}
